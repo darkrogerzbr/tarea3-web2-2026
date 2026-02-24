@@ -1,0 +1,72 @@
+*{
+    margin: 5px;
+}
+body{
+    background-color: yellow;
+}
+.padre{
+    background-color: greenyellow;
+    padding: 15px;
+    margin: 5px;
+}
+.titulo{
+    background-color: blueviolet;
+
+}
+.menu{
+        background-color: azure;
+
+}
+.contenido{
+        background-color: blue;
+        width: auto;
+        height: 350px;
+}
+.pie{
+        background-color: aqua;
+
+}
+.c1{
+    background-color: red;
+    width:500px;
+    height: 250px;
+    position: absolute;
+    top: 130px;
+    left: 130px;
+    
+    
+}
+.c2{
+    background-color: gold;
+    width: 450px;
+    height: 200px;
+    position: absolute;
+    top: 155px;
+    left: 155px;
+}
+.c3{
+    background-color: green;
+    width: 400px;
+    height: 150px;
+    position: absolute;
+    top: 180px;
+    left: 180px;
+}
+.c4{
+    background-color: silver;
+    width: 170px;
+    height: 50px;
+    position: absolute;
+    top: 225px;
+    left: 190px;
+    text-align: center;
+}
+.c5{
+    background-color: silver;
+    width: 170px;
+    height: 50px;
+    position: absolute;
+    top: 225px;
+    left: 399px;
+    text-align: center;
+}
